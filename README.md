@@ -1,12 +1,9 @@
-# BookWyrm Documentation
+This repository is no longer active as it has been [moved to Codeberg](https://codeberg.org/bookwyrm-social/documentation).
 
-You can view the documentation at [docs.joinbookwyrm.com](https://docs.joinbookwyrm.com).
+If you have this repository set as a remote you will need to update the url. 
+In the example below, the remote name is `origin` - adjust for your local setup as needed:
 
-View the main BookWyrm repository at [github.com/bookwyrm-social/bookwyrm](https://github.com/bookwyrm-social/bookwyrm)
-
-## Contributing
-
-More information on contributing to the docs is available [within the docs themselves]([https://docs.joinbookwyrm.com/documentation.html):
-
-* [Editing or creating a page](https://docs.joinbookwyrm.com/documentation.html#editing-or-creating-a-documentation-page)
-* [Building the docs locally to test the output](https://docs.joinbookwyrm.com/documentation.html#building-docs-locally)
+```sh
+git remote set-url origin https://codeberg.org/bookwyrm-social/documentation.git \
+https://github.com/bookwyrm-social/documentation.git
+```
